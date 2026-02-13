@@ -2,15 +2,15 @@
 
 Animated heatmap of ~1.8M NYC Citi Bike trips from January 2026, showing the city "breathing" through a 24-hour cycle.
 
-Sparse nighttime → packed daytime → sparse nighttime, looping seamlessly.
+Sparse nighttime to packed daytime to sparse nighttime, looping seamlessly.
 
 ## Preview
 
-**Peak hour (5:00 PM)** — ~4,865 avg rides/hr
+**Peak hour (5:00 PM)** - ~4,865 avg rides/hr
 
 ![Peak](output/city_breathing_peak.png)
 
-**Night (3:00 AM)** — ~195 avg rides/hr
+**Night (3:00 AM)** - ~195 avg rides/hr
 
 ![Night](output/city_breathing_night.png)
 
@@ -24,11 +24,11 @@ Sparse nighttime → packed daytime → sparse nighttime, looping seamlessly.
 
 ## Stack
 
-- **pandas** — data loading
-- **datashader** — fast point aggregation for millions of trips
-- **Pillow** — image compositing, neon glow, text overlays
-- **contextily** — satellite basemap tiles (Esri)
-- **imageio** — MP4 and GIF encoding
+- **pandas** - data loading
+- **datashader** - fast point aggregation for millions of trips
+- **Pillow** - image compositing, neon glow, text overlays
+- **contextily** - satellite basemap tiles (Esri)
+- **imageio** - MP4 and GIF encoding
 
 ## Run it
 
