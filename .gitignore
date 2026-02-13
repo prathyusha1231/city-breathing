@@ -1,0 +1,7 @@
+CLAUDE.md
+data/
+output/
+__pycache__/
+*.pyc
+*.R
+frame_*.png
