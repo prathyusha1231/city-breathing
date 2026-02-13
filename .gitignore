@@ -1,6 +1,8 @@
 CLAUDE.md
 data/
-output/
+output/*.mp4
+output/*.gif
+nul
 __pycache__/
 *.pyc
 *.R
